@@ -1,0 +1,36 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="toolbar">
+      <button id="folderBtn">选文件夹</button>
+      <button id="fileBtn">选单个</button>
+      <button id="refreshBtn" title="重新扫描当前目录">⟳</button>
+      <input type="text" id="searchBox" placeholder="搜索组件..." disabled />
+    </div>
+
+    <div class="main-container">
+      <!-- 左侧分组树 -->
+      <div class="sidebar">
+        <div id="groupList" class="group-list">
+          <!-- 分组项会在这里生成 -->
+        </div>
+      </div>
+
+      <!-- 右侧网格 -->
+      <div class="content">
+        <div class="status-bar">
+          <span id="statusText">初始化中...</span>
+        </div>
+        <div id="grid" class="grid">
+          <div class="empty-tip">请点击上方按钮，选择包含 PSD 的文件夹</div>
+        </div>
+      </div>
+    </div>
+
+    <script src="main.js"></script>
+  </body>
+</html>
